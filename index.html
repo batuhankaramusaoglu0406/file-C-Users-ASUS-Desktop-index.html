@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Öykü Bahar & Batuhan | Düğün Davetiyesi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#faf7f2;
+    color:#333;
+}
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+    url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1920&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-family:'Playfair Display',serif;
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:1.3rem;
+}
+
+section{
+    padding:80px 20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:2.4rem;
+    margin-bottom:40px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.info{
+    text-align:center;
+    line-height:2;
+    font-size:1.1rem;
+}
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.time-box{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    min-width:120px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.time-box span{
+    display:block;
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.map-btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:14px 28px;
+    background:#b08d57;
+    color:white;
+    text-decoration:none;
+    border-radius:50px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input, textarea, select{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+button{
+    background:#b08d57;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#f1ebe2;
+}
+
+@media(max-width:768px){
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Öykü Bahar & Batuhan</h1>
+        <p>23 Temmuz 2026</p>
+        <p>Mutluluğumuza Ortak Olmaya Davetlisiniz</p>
+    </div>
+</section>
+
+<section>
+<div class="container">
+    <h2>Düğünümüze Kalan Süre</h2>
+    <div class="countdown">
+        <div class="time-box">
+            <span id="days">0</span>
+            Gün
+        </div>
+
+        <div class="time-box">
+            <span id="hours">0</span>
+            Saat
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">0</span>
+            Dakika
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">0</span>
+            Saniye
+        </div>
+    </div>
+</div>
+</section>
+
+<section>
+<div class="container">
+    <h2>Düğün Bilgileri</h2>
+    <div class="card info">
+        <p><strong>Tarih:</strong> 23.07.2026</p>
+        <p><strong>Saat:</strong> 19:30</p>
+        <p><strong>Mekan:</strong> Gözde Kır Düğün Salonu</p>
+        <p><strong>Adres:</strong> Konya, Ereğli, Barbaros Mahallesi</p>
+
+        <a class="map-btn"
+        href="https://share.google/lhABGsGjaEtD2vTuh"
+        target="_blank">
+        Konumu Aç
+        </a>
+    </div>
+</div>
+</section>
+
+<section>
+<div class="container">
+    <h2>Katılım Formu</h2>
+    <div class="card">
+        <form>
+            <input type="text" placeholder="Ad Soyad" required>
+
+            <input type="tel" placeholder="Telefon">
+
+            <select>
+                <option>Katılıyorum</option>
+                <option>Katılamıyorum</option>
+            </select>
+
+            <textarea rows="4" placeholder="Mesajınız"></textarea>
+
+            <button type="submit">Gönder</button>
+        </form>
+    </div>
+</div>
+</section>
+
+<footer>
+    <h3>Öykü Bahar & Batuhan</h3>
+    <p>23 Temmuz 2026 • Saat 19:30</p>
+</footer>
+
+<iframe
+width="0"
+height="0"
+src="https://www.youtube.com/embed/mpohX_R0f2I?autoplay=1&loop=1&playlist=mpohX_R0f2I"
+title="music"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<script>
+const targetDate = new Date("July 23, 2026 19:30:00").getTime();
+
+const timer = setInterval(function(){
+
+const now = new Date().getTime();
+
+const distance = targetDate - now;
+
+const days = Math.floor(distance/(1000*60*60*24));
+const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
+const seconds = Math.floor((distance%(1000*60))/1000);
+
+document.getElementById("days").innerHTML = days;
+document.getElementById("hours").innerHTML = hours;
+document.getElementById("minutes").innerHTML = minutes;
+document.getElementById("seconds").innerHTML = seconds;
+
+},1000);
+</script>
+
+</body>
+</html>
